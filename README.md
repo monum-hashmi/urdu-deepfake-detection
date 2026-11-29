@@ -89,14 +89,14 @@ All numbers are in [`results/`](results/): per-generator and per-seed EERs, augm
 |---|---|
 | Speaker-disjoint split | 11 train / 2 dev / 4 test speakers (4,397 / 799 / 1,598 utterances). Dev: Speaker_05, 13. Test: Speaker_03, 07, 11, 15. Fixed before any training. |
 | Shortcut mitigation | Resample to 16 kHz, trim silence (top_db = 30), RMS-normalise, 4 s window (tiled if shorter; random crop in training for the waveform models only) |
-| Unseen generators | `ur-PK-UzmaNeural`, `ur-PK-AsadNeural` (Microsoft Edge TTS), gTTS (`ur`), `facebook/mms-tts-urd-script_arabic`; 488 prompts each |
+| Unseen configurations | `ur-PK-UzmaNeural`, `ur-PK-AsadNeural` (Microsoft Edge TTS), gTTS (`ur`), `facebook/mms-tts-urd-script_arabic`; 488 prompts each |
 | Voice control | `ur-IN-GulNeural`, `ur-IN-SalmanNeural` (same provider); 976 extra fakes |
 | Codec control | Every test clip of both classes through the same MP3 round trip (24 kHz, 48 kbps, the Microsoft output format) |
 | Out-of-domain control | 267 genuine Urdu utterances from FLEURS (`ur_pk`, dev; all female speakers); a gender-balanced sample of 600 FLEURS train clips |
 | New text | 142 FLEURS dev sentences (highest similarity to any corpus sentence ≤ 0.50), same four configurations |
-| Second provider | `ai4bharat/indic-parler-tts`, six voices set by text description, 60 prompts |
+| Additional provider | `ai4bharat/indic-parler-tts`, six voices set by text description, 60 prompts |
 | Speaker partitions | The paper split plus four further speaker-disjoint folds (4 test speakers each) |
-| Statistics | 3 seeds; cluster bootstrap (recording + its MP3 copy + fakes from its transcript), 2,000 draws; interval of the mean over seeds; paired one-sided tests with Holm correction over 26 comparisons; operating point fixed on the dev set |
+| Statistics | 3 seeds; cluster bootstrap (recording + its MP3 copy + fakes from its transcript), 2,000 draws; interval of the mean over seeds; paired two-sided tests with Holm correction over 26 comparisons; operating point fixed on the dev set |
 
 ## Setup
 
