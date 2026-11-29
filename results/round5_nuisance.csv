@@ -1,0 +1,31 @@
+classifier,feature,test,eer
+logistic,all,seen,40.36
+logistic,all,unseen,27.21
+boosted_trees,all,seen,32.79
+boosted_trees,all,unseen,57.78
+single feature,trimmed_s,seen,46.5
+single feature,trimmed_s,unseen,38.4
+single feature,padded,seen,47.87
+single feature,padded,unseen,44.72
+single feature,silence_frac,seen,42.49
+single feature,silence_frac,unseen,24.38
+single feature,lead_sil,seen,48.25
+single feature,lead_sil,unseen,42.41
+single feature,trail_sil,seen,48.31
+single feature,trail_sil,unseen,47.47
+single feature,window_rms,seen,49.25
+single feature,window_rms,unseen,48.26
+single feature,peak,seen,44.99
+single feature,peak,unseen,34.17
+single feature,clipped_frac,seen,49.94
+single feature,clipped_frac,unseen,50.0
+single feature,hf4,seen,49.69
+single feature,hf4,unseen,20.37
+single feature,hf6,seen,47.68
+single feature,hf6,unseen,11.82
+single feature,centroid,seen,49.44
+single feature,centroid,unseen,27.97
+single feature,rolloff95,seen,47.25
+single feature,rolloff95,unseen,40.17
+single feature,flatness,seen,46.37
+single feature,flatness,unseen,39.3

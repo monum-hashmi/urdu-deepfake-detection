@@ -1,0 +1,13 @@
+setting,speaker,bona_rejected,n_bona,per_seed,fakes_accepted,n_fakes,fa_pct,miss_pct
+ssl-whisper_noaug,Speaker_03,0.0,200,0/0/0,44.67,200,0.0,22.33
+ssl-whisper_noaug,Speaker_07,11.0,200,16/8/9,14.67,199,5.5,7.37
+ssl-whisper_noaug,Speaker_11,11.33,200,11/16/7,22.33,200,5.67,11.17
+ssl-whisper_noaug,Speaker_15,0.67,199,1/1/0,74.67,200,0.34,37.33
+ssl-xlsr_noaug,Speaker_03,0.33,200,0/0/1,3.67,200,0.17,1.83
+ssl-xlsr_noaug,Speaker_07,64.33,200,66/65/62,0.0,199,32.17,0.0
+ssl-xlsr_noaug,Speaker_11,1.0,200,1/1/1,8.0,200,0.5,4.0
+ssl-xlsr_noaug,Speaker_15,2.33,199,2/3/2,6.33,200,1.17,3.17
+ssl-xlsr_noaug_layer5,Speaker_03,0.0,200,0/0/0,22.0,200,0.0,11.0
+ssl-xlsr_noaug_layer5,Speaker_07,0.0,200,0/0/0,59.33,199,0.0,29.82
+ssl-xlsr_noaug_layer5,Speaker_11,0.0,200,0/0/0,82.33,200,0.0,41.17
+ssl-xlsr_noaug_layer5,Speaker_15,0.0,199,0/0/0,1.33,200,0.0,0.67

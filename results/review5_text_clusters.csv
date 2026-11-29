@@ -1,0 +1,5 @@
+setting,clusters,n_clusters,eer,ci_low,ci_high
+ssl-xlsr_noaug,speaker|number,910,2.94,2.3,3.7
+ssl-xlsr_noaug,transcript text,261,2.94,2.2,3.83
+ssl-whisper_noaug,speaker|number,910,16.4,15.28,17.67
+ssl-whisper_noaug,transcript text,261,16.4,15.1,17.69

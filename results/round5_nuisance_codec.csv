@@ -1,0 +1,14 @@
+feature,unseen (original),unseen all-MP3,unseen codec-history
+centroid,27.97,28.05,27.49
+clipped_frac,50.0,50.0,50.0
+flatness,39.3,38.54,38.19
+hf4,20.37,20.62,19.89
+hf6,11.82,11.14,10.14
+lead_sil,42.41,42.43,42.43
+padded,44.72,44.72,44.72
+peak,34.17,34.6,34.42
+rolloff95,40.17,40.84,39.57
+silence_frac,24.38,24.59,24.66
+trail_sil,47.47,47.49,47.49
+trimmed_s,38.4,38.4,38.4
+window_rms,48.26,48.37,48.31

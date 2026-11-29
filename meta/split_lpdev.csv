@@ -1,0 +1,800 @@
+path,label,generator,speaker,split,condition,src_path
+data\lp4k\lpdev_real\Speaker_05_766d871946b7.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\10.wav
+data\lp4k\lpdev_real\Speaker_05_64b071e15cea.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\100.wav
+data\lp4k\lpdev_real\Speaker_05_79f6a5c35fb6.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\101.wav
+data\lp4k\lpdev_real\Speaker_05_708fff92a5c7.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\102.wav
+data\lp4k\lpdev_real\Speaker_05_4e2c4e3f3e10.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\103.wav
+data\lp4k\lpdev_real\Speaker_05_0055d43055a4.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\105.wav
+data\lp4k\lpdev_real\Speaker_05_3543814d6e44.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\111.wav
+data\lp4k\lpdev_real\Speaker_05_3ff98abc4501.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\114.wav
+data\lp4k\lpdev_real\Speaker_05_9f2a778cab1a.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\115.wav
+data\lp4k\lpdev_real\Speaker_05_87eeb5ac5bc3.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\116.wav
+data\lp4k\lpdev_real\Speaker_05_c5742325ab91.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\117.wav
+data\lp4k\lpdev_real\Speaker_05_7e05ddda0c74.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\128.wav
+data\lp4k\lpdev_real\Speaker_05_87b60dc2f8d0.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\129.wav
+data\lp4k\lpdev_real\Speaker_05_693f94b48e9e.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\139.wav
+data\lp4k\lpdev_real\Speaker_05_82e8a6934943.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\14.wav
+data\lp4k\lpdev_real\Speaker_05_0d69705d032c.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\15.wav
+data\lp4k\lpdev_real\Speaker_05_2a19fe8594ca.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\16.wav
+data\lp4k\lpdev_real\Speaker_05_7603df8d49c1.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\17.wav
+data\lp4k\lpdev_real\Speaker_05_8a3d67417c99.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\248.wav
+data\lp4k\lpdev_real\Speaker_05_b12923ae20a1.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\249.wav
+data\lp4k\lpdev_real\Speaker_05_f37ff1c07dd6.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\260.wav
+data\lp4k\lpdev_real\Speaker_05_5e3859adeac4.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\261.wav
+data\lp4k\lpdev_real\Speaker_05_4aa311efc60f.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\262.wav
+data\lp4k\lpdev_real\Speaker_05_f33cb7aa6dc8.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\263.wav
+data\lp4k\lpdev_real\Speaker_05_cd27a1c6d178.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\267.wav
+data\lp4k\lpdev_real\Speaker_05_d4d4c0a2497f.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\273.wav
+data\lp4k\lpdev_real\Speaker_05_286bde4d32d3.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\274.wav
+data\lp4k\lpdev_real\Speaker_05_786ff5595870.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\275.wav
+data\lp4k\lpdev_real\Speaker_05_a8be7503b73d.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\276.wav
+data\lp4k\lpdev_real\Speaker_05_c518d00f6540.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\277.wav
+data\lp4k\lpdev_real\Speaker_05_b2662eb8cb5f.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\28.wav
+data\lp4k\lpdev_real\Speaker_05_555a925b79b3.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\288.wav
+data\lp4k\lpdev_real\Speaker_05_97e17af93f63.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\289.wav
+data\lp4k\lpdev_real\Speaker_05_72bce7552e4b.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\29.wav
+data\lp4k\lpdev_real\Speaker_05_35b23f2e6afe.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\298.wav
+data\lp4k\lpdev_real\Speaker_05_1a118b45eaab.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\300.wav
+data\lp4k\lpdev_real\Speaker_05_8efea1a38116.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\301.wav
+data\lp4k\lpdev_real\Speaker_05_657536973902.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\302.wav
+data\lp4k\lpdev_real\Speaker_05_044bef7ed196.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\303.wav
+data\lp4k\lpdev_real\Speaker_05_ed39267a1ea1.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\306.wav
+data\lp4k\lpdev_real\Speaker_05_8ee66573b641.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\307.wav
+data\lp4k\lpdev_real\Speaker_05_8b54dd16f20d.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\313.wav
+data\lp4k\lpdev_real\Speaker_05_94f245eca6e7.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\314.wav
+data\lp4k\lpdev_real\Speaker_05_29ab25fd2e62.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\315.wav
+data\lp4k\lpdev_real\Speaker_05_27d8fc923c21.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\316.wav
+data\lp4k\lpdev_real\Speaker_05_b7f7adbea276.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\317.wav
+data\lp4k\lpdev_real\Speaker_05_b76e64e22982.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\328.wav
+data\lp4k\lpdev_real\Speaker_05_d09a510df077.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\329.wav
+data\lp4k\lpdev_real\Speaker_05_cbc1818bb0a5.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\38.wav
+data\lp4k\lpdev_real\Speaker_05_f4a4b382746a.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\448.wav
+data\lp4k\lpdev_real\Speaker_05_96a753ae9f98.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\449.wav
+data\lp4k\lpdev_real\Speaker_05_a73672bb85c8.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\458.wav
+data\lp4k\lpdev_real\Speaker_05_f5c3856ead84.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\459.wav
+data\lp4k\lpdev_real\Speaker_05_a92c37038ff7.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\460.wav
+data\lp4k\lpdev_real\Speaker_05_6d0c258229d7.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\461.wav
+data\lp4k\lpdev_real\Speaker_05_f50bec90f400.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\464.wav
+data\lp4k\lpdev_real\Speaker_05_abe558d10a78.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\465.wav
+data\lp4k\lpdev_real\Speaker_05_1d1e2ad3af80.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\466.wav
+data\lp4k\lpdev_real\Speaker_05_755f7711ae90.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\467.wav
+data\lp4k\lpdev_real\Speaker_05_0fd101fc959e.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\470.wav
+data\lp4k\lpdev_real\Speaker_05_d547a7476c3d.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\471.wav
+data\lp4k\lpdev_real\Speaker_05_4a636ce5952f.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\472.wav
+data\lp4k\lpdev_real\Speaker_05_d86139ab26ce.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\473.wav
+data\lp4k\lpdev_real\Speaker_05_55b7042ed857.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\474.wav
+data\lp4k\lpdev_real\Speaker_05_45f9ff47aa2b.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\475.wav
+data\lp4k\lpdev_real\Speaker_05_ba24e6873305.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\498.wav
+data\lp4k\lpdev_real\Speaker_05_b13ae89ce733.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\499.wav
+data\lp4k\lpdev_real\Speaker_05_32e724c9774f.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\501.wav
+data\lp4k\lpdev_real\Speaker_05_be3fe658847a.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\504.wav
+data\lp4k\lpdev_real\Speaker_05_86a1281f992b.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\505.wav
+data\lp4k\lpdev_real\Speaker_05_72c829513a05.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\506.wav
+data\lp4k\lpdev_real\Speaker_05_cf9cd5e9bd2c.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\507.wav
+data\lp4k\lpdev_real\Speaker_05_61d1d0b793d5.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\510.wav
+data\lp4k\lpdev_real\Speaker_05_ad5580bef302.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\511.wav
+data\lp4k\lpdev_real\Speaker_05_b5eefdcf086e.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\512.wav
+data\lp4k\lpdev_real\Speaker_05_5ee1a59092b4.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\513.wav
+data\lp4k\lpdev_real\Speaker_05_10d95b25d75b.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\515.wav
+data\lp4k\lpdev_real\Speaker_05_640f6d0f3d18.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\529.wav
+data\lp4k\lpdev_real\Speaker_05_b90732276a4f.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\538.wav
+data\lp4k\lpdev_real\Speaker_05_6eed58398946.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\539.wav
+data\lp4k\lpdev_real\Speaker_05_5bc0732bdcb4.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\658.wav
+data\lp4k\lpdev_real\Speaker_05_41fcdb2f11a9.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\659.wav
+data\lp4k\lpdev_real\Speaker_05_03549551325b.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\663.wav
+data\lp4k\lpdev_real\Speaker_05_f51bf1baa980.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\664.wav
+data\lp4k\lpdev_real\Speaker_05_bbb1573aa9f1.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\665.wav
+data\lp4k\lpdev_real\Speaker_05_eb29229a5bfd.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\666.wav
+data\lp4k\lpdev_real\Speaker_05_a69f01d1d8c6.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\667.wav
+data\lp4k\lpdev_real\Speaker_05_3fc7d3a99b4e.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\670.wav
+data\lp4k\lpdev_real\Speaker_05_262550c1a1be.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\671.wav
+data\lp4k\lpdev_real\Speaker_05_05884fcfa89a.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\672.wav
+data\lp4k\lpdev_real\Speaker_05_7445052abf77.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\673.wav
+data\lp4k\lpdev_real\Speaker_05_215e42da134f.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\677.wav
+data\lp4k\lpdev_real\Speaker_05_8741f104cc72.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\688.wav
+data\lp4k\lpdev_real\Speaker_05_75f30170679f.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\698.wav
+data\lp4k\lpdev_real\Speaker_05_42bda2723b01.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\699.wav
+data\lp4k\lpdev_real\Speaker_05_faff33fdc241.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\703.wav
+data\lp4k\lpdev_real\Speaker_05_cc9607254acc.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\704.wav
+data\lp4k\lpdev_real\Speaker_05_025c59bf71e4.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\705.wav
+data\lp4k\lpdev_real\Speaker_05_47cd87771cb0.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\706.wav
+data\lp4k\lpdev_real\Speaker_05_05c765b601f0.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 1\707.wav
+data\lp4k\lpdev_real\Speaker_05_64baf499217e.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\10.wav
+data\lp4k\lpdev_real\Speaker_05_3662b0a0caf8.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\100.wav
+data\lp4k\lpdev_real\Speaker_05_c06602b54d85.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\101.wav
+data\lp4k\lpdev_real\Speaker_05_aa625b611ef9.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\102.wav
+data\lp4k\lpdev_real\Speaker_05_2ccdf9420632.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\103.wav
+data\lp4k\lpdev_real\Speaker_05_c7107e56f1fc.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\104.wav
+data\lp4k\lpdev_real\Speaker_05_a1554e8c954b.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\105.wav
+data\lp4k\lpdev_real\Speaker_05_da25664fa26e.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\106.wav
+data\lp4k\lpdev_real\Speaker_05_e0c64268334e.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\107.wav
+data\lp4k\lpdev_real\Speaker_05_e25611bd259a.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\11.wav
+data\lp4k\lpdev_real\Speaker_05_913c3a330f71.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\110.wav
+data\lp4k\lpdev_real\Speaker_05_4427c78c1511.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\111.wav
+data\lp4k\lpdev_real\Speaker_05_d0fa00220045.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\112.wav
+data\lp4k\lpdev_real\Speaker_05_3ab77ab35c06.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\113.wav
+data\lp4k\lpdev_real\Speaker_05_3883015e746a.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\114.wav
+data\lp4k\lpdev_real\Speaker_05_a9553f69b7d4.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\115.wav
+data\lp4k\lpdev_real\Speaker_05_9f290761d694.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\116.wav
+data\lp4k\lpdev_real\Speaker_05_a3cec3cbeda7.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\117.wav
+data\lp4k\lpdev_real\Speaker_05_e0aaf5aee2d0.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\12.wav
+data\lp4k\lpdev_real\Speaker_05_5592fdfad6ee.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\128.wav
+data\lp4k\lpdev_real\Speaker_05_95f90e568120.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\129.wav
+data\lp4k\lpdev_real\Speaker_05_fc2379dd0847.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\13.wav
+data\lp4k\lpdev_real\Speaker_05_8f07c14475fa.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\138.wav
+data\lp4k\lpdev_real\Speaker_05_30d39d248a2f.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\139.wav
+data\lp4k\lpdev_real\Speaker_05_f9fce2b864b6.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\14.wav
+data\lp4k\lpdev_real\Speaker_05_7fbeb0b31ad3.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\15.wav
+data\lp4k\lpdev_real\Speaker_05_a1709e3cb672.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\16.wav
+data\lp4k\lpdev_real\Speaker_05_562efc994a03.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\17.wav
+data\lp4k\lpdev_real\Speaker_05_8d464ebf6c35.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\202.wav
+data\lp4k\lpdev_real\Speaker_05_eab735a4ae61.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\216.wav
+data\lp4k\lpdev_real\Speaker_05_b839f2b344ed.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\248.wav
+data\lp4k\lpdev_real\Speaker_05_d5ca764e6d52.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\249.wav
+data\lp4k\lpdev_real\Speaker_05_4013129a8b00.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\258.wav
+data\lp4k\lpdev_real\Speaker_05_5d10b30dde40.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\259.wav
+data\lp4k\lpdev_real\Speaker_05_8d5dcdccec01.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\260.wav
+data\lp4k\lpdev_real\Speaker_05_edc064c662c0.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\261.wav
+data\lp4k\lpdev_real\Speaker_05_3aa9ab40770f.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\262.wav
+data\lp4k\lpdev_real\Speaker_05_c50170c40379.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\263.wav
+data\lp4k\lpdev_real\Speaker_05_e71661dca97d.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\264.wav
+data\lp4k\lpdev_real\Speaker_05_e4376a3d37c4.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\265.wav
+data\lp4k\lpdev_real\Speaker_05_45d959e2e1c6.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\266.wav
+data\lp4k\lpdev_real\Speaker_05_72df14ad9f82.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\267.wav
+data\lp4k\lpdev_real\Speaker_05_a1c7f9193644.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\270.wav
+data\lp4k\lpdev_real\Speaker_05_9a8d15ef609a.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\271.wav
+data\lp4k\lpdev_real\Speaker_05_29b1d19d5b8c.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\272.wav
+data\lp4k\lpdev_real\Speaker_05_5e7037bac1db.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\273.wav
+data\lp4k\lpdev_real\Speaker_05_bffa2c69aa01.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\274.wav
+data\lp4k\lpdev_real\Speaker_05_db671b7c8189.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\275.wav
+data\lp4k\lpdev_real\Speaker_05_3560efeb3b74.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\276.wav
+data\lp4k\lpdev_real\Speaker_05_034c617c009e.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\277.wav
+data\lp4k\lpdev_real\Speaker_05_87aef72a8226.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\28.wav
+data\lp4k\lpdev_real\Speaker_05_35e7ad3aef3e.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\288.wav
+data\lp4k\lpdev_real\Speaker_05_92ff7886e8ef.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\289.wav
+data\lp4k\lpdev_real\Speaker_05_53b7c92b6809.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\29.wav
+data\lp4k\lpdev_real\Speaker_05_71188d23e237.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\298.wav
+data\lp4k\lpdev_real\Speaker_05_cf0661eb390c.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\299.wav
+data\lp4k\lpdev_real\Speaker_05_209f9726b46e.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\300.wav
+data\lp4k\lpdev_real\Speaker_05_e085c309297e.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\301.wav
+data\lp4k\lpdev_real\Speaker_05_5f81a8b0c528.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\302.wav
+data\lp4k\lpdev_real\Speaker_05_7ff78e9ad837.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\303.wav
+data\lp4k\lpdev_real\Speaker_05_f877a40c38c5.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\304.wav
+data\lp4k\lpdev_real\Speaker_05_3fc19c9d0c3a.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\305.wav
+data\lp4k\lpdev_real\Speaker_05_45b9001e004d.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\306.wav
+data\lp4k\lpdev_real\Speaker_05_b6b968c41de9.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\307.wav
+data\lp4k\lpdev_real\Speaker_05_04033a78ddb4.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\310.wav
+data\lp4k\lpdev_real\Speaker_05_d971f8ff50fe.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\311.wav
+data\lp4k\lpdev_real\Speaker_05_80e892d230fa.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\312.wav
+data\lp4k\lpdev_real\Speaker_05_1f39b9283b0d.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\313.wav
+data\lp4k\lpdev_real\Speaker_05_a293a1d5bca4.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\314.wav
+data\lp4k\lpdev_real\Speaker_05_aa5740903025.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\315.wav
+data\lp4k\lpdev_real\Speaker_05_e46fea897af8.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\316.wav
+data\lp4k\lpdev_real\Speaker_05_2fca2fcad8d0.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\317.wav
+data\lp4k\lpdev_real\Speaker_05_4255a2def494.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\328.wav
+data\lp4k\lpdev_real\Speaker_05_a48ca0a94ff6.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\329.wav
+data\lp4k\lpdev_real\Speaker_05_82b6dbbc8136.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\338.wav
+data\lp4k\lpdev_real\Speaker_05_93f4f0f7d6be.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\339.wav
+data\lp4k\lpdev_real\Speaker_05_376e5bb07b1a.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\38.wav
+data\lp4k\lpdev_real\Speaker_05_437db7276953.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\39.wav
+data\lp4k\lpdev_real\Speaker_05_5bf28bb3dc5c.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\448.wav
+data\lp4k\lpdev_real\Speaker_05_a90234be60d7.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\449.wav
+data\lp4k\lpdev_real\Speaker_05_95dcacc8f35e.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\458.wav
+data\lp4k\lpdev_real\Speaker_05_ced3016d55fa.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\459.wav
+data\lp4k\lpdev_real\Speaker_05_6efd55f8eec7.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\460.wav
+data\lp4k\lpdev_real\Speaker_05_3ecb3921d60f.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\461.wav
+data\lp4k\lpdev_real\Speaker_05_8c83f8724c7e.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\462.wav
+data\lp4k\lpdev_real\Speaker_05_1301ec933723.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\463.wav
+data\lp4k\lpdev_real\Speaker_05_47d2f982b2ab.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\464.wav
+data\lp4k\lpdev_real\Speaker_05_8aacfe60c823.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\465.wav
+data\lp4k\lpdev_real\Speaker_05_c413ca44a989.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\466.wav
+data\lp4k\lpdev_real\Speaker_05_b16ded309200.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\467.wav
+data\lp4k\lpdev_real\Speaker_05_42e72aec023f.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\470.wav
+data\lp4k\lpdev_real\Speaker_05_4a3bad86b005.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\471.wav
+data\lp4k\lpdev_real\Speaker_05_efcf75e31e1d.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\472.wav
+data\lp4k\lpdev_real\Speaker_05_f32e95db39ba.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\473.wav
+data\lp4k\lpdev_real\Speaker_05_8b9e7e35aa94.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\474.wav
+data\lp4k\lpdev_real\Speaker_05_b260358d016c.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\475.wav
+data\lp4k\lpdev_real\Speaker_05_6c876bb01ad1.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\476.wav
+data\lp4k\lpdev_real\Speaker_05_b94f2d821894.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\477.wav
+data\lp4k\lpdev_real\Speaker_05_04fc975d4c76.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\488.wav
+data\lp4k\lpdev_real\Speaker_05_119dec078cd8.wav,bonafide,real,Speaker_05,dev,original,data\urdu_deepfake\Bonafide\Speaker_05\Part 2\489.wav
+data\lp4k\lpdev_real\Speaker_13_3c05ab61368f.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\10.wav
+data\lp4k\lpdev_real\Speaker_13_e9729e19e274.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\100.wav
+data\lp4k\lpdev_real\Speaker_13_918b0d6b62f7.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\101.wav
+data\lp4k\lpdev_real\Speaker_13_56c1657d5bb9.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\102.wav
+data\lp4k\lpdev_real\Speaker_13_b6c1793ef34a.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\103.wav
+data\lp4k\lpdev_real\Speaker_13_a8e92475a028.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\105.wav
+data\lp4k\lpdev_real\Speaker_13_49d12e5c0416.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\111.wav
+data\lp4k\lpdev_real\Speaker_13_9afab785fd2b.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\114.wav
+data\lp4k\lpdev_real\Speaker_13_cb5792468a4a.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\115.wav
+data\lp4k\lpdev_real\Speaker_13_3979914d3866.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\116.wav
+data\lp4k\lpdev_real\Speaker_13_1d9dcbe03afc.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\117.wav
+data\lp4k\lpdev_real\Speaker_13_030c81bde1c4.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\128.wav
+data\lp4k\lpdev_real\Speaker_13_eca8b380e68d.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\129.wav
+data\lp4k\lpdev_real\Speaker_13_f98b8e77ec22.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\139.wav
+data\lp4k\lpdev_real\Speaker_13_73685110328d.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\14.wav
+data\lp4k\lpdev_real\Speaker_13_f326efa76891.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\15.wav
+data\lp4k\lpdev_real\Speaker_13_39a6e2b8e95c.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\16.wav
+data\lp4k\lpdev_real\Speaker_13_5171197a17e3.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\17.wav
+data\lp4k\lpdev_real\Speaker_13_9c7a7b44d55e.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\248.wav
+data\lp4k\lpdev_real\Speaker_13_2c3f034040b9.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\249.wav
+data\lp4k\lpdev_real\Speaker_13_d6b345d815af.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\260.wav
+data\lp4k\lpdev_real\Speaker_13_d25edfbb1c40.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\261.wav
+data\lp4k\lpdev_real\Speaker_13_95afa3adae04.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\262.wav
+data\lp4k\lpdev_real\Speaker_13_25c051cfc29c.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\263.wav
+data\lp4k\lpdev_real\Speaker_13_2347d481c1e4.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\267.wav
+data\lp4k\lpdev_real\Speaker_13_a8be2b70191a.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\273.wav
+data\lp4k\lpdev_real\Speaker_13_674e679b4fa3.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\274.wav
+data\lp4k\lpdev_real\Speaker_13_34982f983674.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\275.wav
+data\lp4k\lpdev_real\Speaker_13_ca6b24ba5a16.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\276.wav
+data\lp4k\lpdev_real\Speaker_13_bef0518ae6ed.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\277.wav
+data\lp4k\lpdev_real\Speaker_13_963586ae13db.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\28.wav
+data\lp4k\lpdev_real\Speaker_13_2e48c3476b27.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\288.wav
+data\lp4k\lpdev_real\Speaker_13_4567dc70ec28.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\289.wav
+data\lp4k\lpdev_real\Speaker_13_8ef0396836b1.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\29.wav
+data\lp4k\lpdev_real\Speaker_13_7402bc7f303b.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\298.wav
+data\lp4k\lpdev_real\Speaker_13_f5f0b74ee6d9.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\300.wav
+data\lp4k\lpdev_real\Speaker_13_e0e759de878b.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\301.wav
+data\lp4k\lpdev_real\Speaker_13_255969a88f1a.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\302.wav
+data\lp4k\lpdev_real\Speaker_13_2fba7069ece0.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\303.wav
+data\lp4k\lpdev_real\Speaker_13_3243d8bd8d5c.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\306.wav
+data\lp4k\lpdev_real\Speaker_13_e7ac996892e3.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\307.wav
+data\lp4k\lpdev_real\Speaker_13_e1551d9bd154.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\313.wav
+data\lp4k\lpdev_real\Speaker_13_b96518b04a93.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\314.wav
+data\lp4k\lpdev_real\Speaker_13_01ac556fc219.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\315.wav
+data\lp4k\lpdev_real\Speaker_13_23332ef9dcea.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\316.wav
+data\lp4k\lpdev_real\Speaker_13_8c421b730a2f.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\317.wav
+data\lp4k\lpdev_real\Speaker_13_1c7de37cc18c.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\328.wav
+data\lp4k\lpdev_real\Speaker_13_510d3691b116.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\329.wav
+data\lp4k\lpdev_real\Speaker_13_c3d0c2d97564.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\38.wav
+data\lp4k\lpdev_real\Speaker_13_df48837177d2.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\448.wav
+data\lp4k\lpdev_real\Speaker_13_c603479a0542.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\449.wav
+data\lp4k\lpdev_real\Speaker_13_6c81e47086c0.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\458.wav
+data\lp4k\lpdev_real\Speaker_13_20b48c46b68d.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\459.wav
+data\lp4k\lpdev_real\Speaker_13_c6b173b4a874.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\460.wav
+data\lp4k\lpdev_real\Speaker_13_63c30d5c79e6.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\461.wav
+data\lp4k\lpdev_real\Speaker_13_24b25aea7eb8.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\464.wav
+data\lp4k\lpdev_real\Speaker_13_e661cbf078a2.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\465.wav
+data\lp4k\lpdev_real\Speaker_13_abba6824e311.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\466.wav
+data\lp4k\lpdev_real\Speaker_13_de53a2c8acea.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\467.wav
+data\lp4k\lpdev_real\Speaker_13_ad1415fef745.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\470.wav
+data\lp4k\lpdev_real\Speaker_13_04e0cfc379a6.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\471.wav
+data\lp4k\lpdev_real\Speaker_13_7831539227d3.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\472.wav
+data\lp4k\lpdev_real\Speaker_13_2ac1fe373921.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\473.wav
+data\lp4k\lpdev_real\Speaker_13_f104e69c13ac.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\474.wav
+data\lp4k\lpdev_real\Speaker_13_ca0f28065022.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\475.wav
+data\lp4k\lpdev_real\Speaker_13_9bc5d63952f9.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\498.wav
+data\lp4k\lpdev_real\Speaker_13_fec6e94e78f1.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\499.wav
+data\lp4k\lpdev_real\Speaker_13_d963dca7e864.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\501.wav
+data\lp4k\lpdev_real\Speaker_13_ee626f7da5b9.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\504.wav
+data\lp4k\lpdev_real\Speaker_13_dfc024557bc8.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\505.wav
+data\lp4k\lpdev_real\Speaker_13_8d2766ffd60c.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\506.wav
+data\lp4k\lpdev_real\Speaker_13_15743573f2df.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\507.wav
+data\lp4k\lpdev_real\Speaker_13_0bfecb32c2a7.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\510.wav
+data\lp4k\lpdev_real\Speaker_13_17c1ca61a106.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\511.wav
+data\lp4k\lpdev_real\Speaker_13_522638fb818b.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\512.wav
+data\lp4k\lpdev_real\Speaker_13_b7d6ece75953.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\513.wav
+data\lp4k\lpdev_real\Speaker_13_a200b46414f1.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\515.wav
+data\lp4k\lpdev_real\Speaker_13_a615033f99d2.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\529.wav
+data\lp4k\lpdev_real\Speaker_13_f2eda6bf498e.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\538.wav
+data\lp4k\lpdev_real\Speaker_13_6f2cd155f458.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\539.wav
+data\lp4k\lpdev_real\Speaker_13_daf8e90572e7.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\658.wav
+data\lp4k\lpdev_real\Speaker_13_41a7df425bb4.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\659.wav
+data\lp4k\lpdev_real\Speaker_13_588829e6cda8.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\663.wav
+data\lp4k\lpdev_real\Speaker_13_159a3f331b92.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\664.wav
+data\lp4k\lpdev_real\Speaker_13_9ba91dc84030.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\665.wav
+data\lp4k\lpdev_real\Speaker_13_336c6546c102.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\666.wav
+data\lp4k\lpdev_real\Speaker_13_159a0d170543.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\667.wav
+data\lp4k\lpdev_real\Speaker_13_a3a12838f3fe.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\670.wav
+data\lp4k\lpdev_real\Speaker_13_fd1975593728.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\671.wav
+data\lp4k\lpdev_real\Speaker_13_004e15d832c3.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\672.wav
+data\lp4k\lpdev_real\Speaker_13_3f0186c46ada.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\673.wav
+data\lp4k\lpdev_real\Speaker_13_324a2531eaee.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\677.wav
+data\lp4k\lpdev_real\Speaker_13_85222e541ff7.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\688.wav
+data\lp4k\lpdev_real\Speaker_13_e36abe42223b.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\698.wav
+data\lp4k\lpdev_real\Speaker_13_65058a7fcafe.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\699.wav
+data\lp4k\lpdev_real\Speaker_13_c94a3d42218a.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\703.wav
+data\lp4k\lpdev_real\Speaker_13_8382a096fef6.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\704.wav
+data\lp4k\lpdev_real\Speaker_13_7c37436aa2c9.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\705.wav
+data\lp4k\lpdev_real\Speaker_13_053856a2dfbb.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\706.wav
+data\lp4k\lpdev_real\Speaker_13_7ed0807b3a1b.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 1\707.wav
+data\lp4k\lpdev_real\Speaker_13_1ca12043e7e4.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\10.wav
+data\lp4k\lpdev_real\Speaker_13_94985b379fd0.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\100.wav
+data\lp4k\lpdev_real\Speaker_13_334e5da20302.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\101.wav
+data\lp4k\lpdev_real\Speaker_13_ed3990d4fbf8.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\102.wav
+data\lp4k\lpdev_real\Speaker_13_99bed523943a.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\103.wav
+data\lp4k\lpdev_real\Speaker_13_c45164114cdb.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\104.wav
+data\lp4k\lpdev_real\Speaker_13_87335395c96c.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\105.wav
+data\lp4k\lpdev_real\Speaker_13_848ed2b67c1b.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\106.wav
+data\lp4k\lpdev_real\Speaker_13_82f04ff6ddf5.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\107.wav
+data\lp4k\lpdev_real\Speaker_13_40f897a2d181.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\11.wav
+data\lp4k\lpdev_real\Speaker_13_e61169147298.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\110.wav
+data\lp4k\lpdev_real\Speaker_13_b0134dd67f86.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\111.wav
+data\lp4k\lpdev_real\Speaker_13_0dcc547ee3d6.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\112.wav
+data\lp4k\lpdev_real\Speaker_13_b10d3f5c76e2.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\113.wav
+data\lp4k\lpdev_real\Speaker_13_0725bd62c27a.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\114.wav
+data\lp4k\lpdev_real\Speaker_13_bc067af9b769.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\115.wav
+data\lp4k\lpdev_real\Speaker_13_96e89a7e6821.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\116.wav
+data\lp4k\lpdev_real\Speaker_13_f8b3821ee9e8.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\117.wav
+data\lp4k\lpdev_real\Speaker_13_156f19fe6166.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\12.wav
+data\lp4k\lpdev_real\Speaker_13_0c19db2c5f5a.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\128.wav
+data\lp4k\lpdev_real\Speaker_13_01cfcb7dce6a.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\129.wav
+data\lp4k\lpdev_real\Speaker_13_0e6ee240a363.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\13.wav
+data\lp4k\lpdev_real\Speaker_13_11cadb86dbf5.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\138.wav
+data\lp4k\lpdev_real\Speaker_13_a86a05c34a32.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\139.wav
+data\lp4k\lpdev_real\Speaker_13_c698d1288f69.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\14.wav
+data\lp4k\lpdev_real\Speaker_13_ab9dce16547c.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\15.wav
+data\lp4k\lpdev_real\Speaker_13_e9fda964f81f.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\16.wav
+data\lp4k\lpdev_real\Speaker_13_56b973eb21f0.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\17.wav
+data\lp4k\lpdev_real\Speaker_13_876dd98654e8.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\202.wav
+data\lp4k\lpdev_real\Speaker_13_027775505b40.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\216.wav
+data\lp4k\lpdev_real\Speaker_13_ed10b020a17d.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\248.wav
+data\lp4k\lpdev_real\Speaker_13_65c4ae9f4f21.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\249.wav
+data\lp4k\lpdev_real\Speaker_13_95ce83475177.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\258.wav
+data\lp4k\lpdev_real\Speaker_13_e352de5882e1.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\259.wav
+data\lp4k\lpdev_real\Speaker_13_1a27c69420a6.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\260.wav
+data\lp4k\lpdev_real\Speaker_13_0b16d82418c7.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\261.wav
+data\lp4k\lpdev_real\Speaker_13_91c69754fb34.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\262.wav
+data\lp4k\lpdev_real\Speaker_13_e8f72477aee0.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\263.wav
+data\lp4k\lpdev_real\Speaker_13_5f98465cb2a7.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\264.wav
+data\lp4k\lpdev_real\Speaker_13_3cd617f7c82c.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\265.wav
+data\lp4k\lpdev_real\Speaker_13_11b767aefadc.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\266.wav
+data\lp4k\lpdev_real\Speaker_13_77a126cd8bb8.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\267.wav
+data\lp4k\lpdev_real\Speaker_13_92f7d964b607.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\270.wav
+data\lp4k\lpdev_real\Speaker_13_530d1c57ffbd.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\271.wav
+data\lp4k\lpdev_real\Speaker_13_ae3259c272c4.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\272.wav
+data\lp4k\lpdev_real\Speaker_13_201bd5c14111.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\273.wav
+data\lp4k\lpdev_real\Speaker_13_6c7bd7259c85.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\274.wav
+data\lp4k\lpdev_real\Speaker_13_433318c62814.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\275.wav
+data\lp4k\lpdev_real\Speaker_13_a28d40c5ab8e.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\276.wav
+data\lp4k\lpdev_real\Speaker_13_035811fe8e9b.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\277.wav
+data\lp4k\lpdev_real\Speaker_13_12b958a7d580.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\28.wav
+data\lp4k\lpdev_real\Speaker_13_01a808efa1b2.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\288.wav
+data\lp4k\lpdev_real\Speaker_13_54d30ac6a0c9.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\289.wav
+data\lp4k\lpdev_real\Speaker_13_b7a00d7ec810.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\29.wav
+data\lp4k\lpdev_real\Speaker_13_001d0f3773dd.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\298.wav
+data\lp4k\lpdev_real\Speaker_13_e057404e071a.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\299.wav
+data\lp4k\lpdev_real\Speaker_13_d068daa95c63.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\300.wav
+data\lp4k\lpdev_real\Speaker_13_535e19f9adbe.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\301.wav
+data\lp4k\lpdev_real\Speaker_13_c74b80c24a3a.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\302.wav
+data\lp4k\lpdev_real\Speaker_13_6a5d9b4efef7.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\303.wav
+data\lp4k\lpdev_real\Speaker_13_f72f04ce839e.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\304.wav
+data\lp4k\lpdev_real\Speaker_13_f3147fb1277b.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\305.wav
+data\lp4k\lpdev_real\Speaker_13_36917c9b94db.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\306.wav
+data\lp4k\lpdev_real\Speaker_13_8772bf11e640.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\307.wav
+data\lp4k\lpdev_real\Speaker_13_9eebabe52fd4.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\310.wav
+data\lp4k\lpdev_real\Speaker_13_2868b27591dc.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\311.wav
+data\lp4k\lpdev_real\Speaker_13_6c5d14a829a2.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\312.wav
+data\lp4k\lpdev_real\Speaker_13_c98dd59e6535.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\313.wav
+data\lp4k\lpdev_real\Speaker_13_dfda7892b5a0.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\314.wav
+data\lp4k\lpdev_real\Speaker_13_a31d74b5ce12.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\315.wav
+data\lp4k\lpdev_real\Speaker_13_5201adb95363.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\316.wav
+data\lp4k\lpdev_real\Speaker_13_b0ad5b6a99fb.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\317.wav
+data\lp4k\lpdev_real\Speaker_13_02e8b60b8fcf.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\328.wav
+data\lp4k\lpdev_real\Speaker_13_45b4c048f11f.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\329.wav
+data\lp4k\lpdev_real\Speaker_13_c03eb8779db1.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\338.wav
+data\lp4k\lpdev_real\Speaker_13_1e28e6bdc14c.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\339.wav
+data\lp4k\lpdev_real\Speaker_13_f821b95e40c3.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\38.wav
+data\lp4k\lpdev_real\Speaker_13_c3d61b25bdd3.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\39.wav
+data\lp4k\lpdev_real\Speaker_13_e10190efc393.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\448.wav
+data\lp4k\lpdev_real\Speaker_13_4f7ed3aae653.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\449.wav
+data\lp4k\lpdev_real\Speaker_13_d7b3468c43ac.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\458.wav
+data\lp4k\lpdev_real\Speaker_13_6ebac929ce04.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\459.wav
+data\lp4k\lpdev_real\Speaker_13_4a66a340169e.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\460.wav
+data\lp4k\lpdev_real\Speaker_13_bcdcd732dff3.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\461.wav
+data\lp4k\lpdev_real\Speaker_13_86a4a3f1bfa5.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\462.wav
+data\lp4k\lpdev_real\Speaker_13_b56ac96fa6b7.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\463.wav
+data\lp4k\lpdev_real\Speaker_13_a319aae4a018.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\464.wav
+data\lp4k\lpdev_real\Speaker_13_878bc85e8183.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\465.wav
+data\lp4k\lpdev_real\Speaker_13_22f316ccd2ea.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\466.wav
+data\lp4k\lpdev_real\Speaker_13_934f720b63aa.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\467.wav
+data\lp4k\lpdev_real\Speaker_13_1bc05ab2b18a.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\470.wav
+data\lp4k\lpdev_real\Speaker_13_ab972a7f2acb.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\471.wav
+data\lp4k\lpdev_real\Speaker_13_392afaca3aa9.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\472.wav
+data\lp4k\lpdev_real\Speaker_13_0ffef4d37244.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\473.wav
+data\lp4k\lpdev_real\Speaker_13_79e983f9d2ed.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\474.wav
+data\lp4k\lpdev_real\Speaker_13_e77633406877.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\475.wav
+data\lp4k\lpdev_real\Speaker_13_7009e329e634.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\476.wav
+data\lp4k\lpdev_real\Speaker_13_d4295b0d86bb.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\477.wav
+data\lp4k\lpdev_real\Speaker_13_0a98f9377d30.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\488.wav
+data\lp4k\lpdev_real\Speaker_13_3b38d9336ee3.wav,bonafide,real,Speaker_13,dev,original,data\urdu_deepfake\Bonafide\Speaker_13\Part 2\489.wav
+data\lp4k\lpdev_vits\Speaker_05_9572c7415233.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\10.wav
+data\lp4k\lpdev_vits\Speaker_05_5d84df7b844e.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\100.wav
+data\lp4k\lpdev_vits\Speaker_05_0493e40612a3.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\101.wav
+data\lp4k\lpdev_vits\Speaker_05_3cc26513e0fe.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\102.wav
+data\lp4k\lpdev_vits\Speaker_05_b242646020e8.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\103.wav
+data\lp4k\lpdev_vits\Speaker_05_f3ed2dadfbc6.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\104.wav
+data\lp4k\lpdev_vits\Speaker_05_e122e2f42d46.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\105.wav
+data\lp4k\lpdev_vits\Speaker_05_43a6074ff450.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\106.wav
+data\lp4k\lpdev_vits\Speaker_05_844e2debe5c5.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\107.wav
+data\lp4k\lpdev_vits\Speaker_05_69139ca0521b.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\11.wav
+data\lp4k\lpdev_vits\Speaker_05_c1b5fd345703.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\110.wav
+data\lp4k\lpdev_vits\Speaker_05_72c7c80247c1.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\111.wav
+data\lp4k\lpdev_vits\Speaker_05_f3fab67069e6.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\112.wav
+data\lp4k\lpdev_vits\Speaker_05_11377eb1a4ce.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\113.wav
+data\lp4k\lpdev_vits\Speaker_05_4ca12d449395.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\114.wav
+data\lp4k\lpdev_vits\Speaker_05_e2233f019aad.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\115.wav
+data\lp4k\lpdev_vits\Speaker_05_ce3c07e320df.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\116.wav
+data\lp4k\lpdev_vits\Speaker_05_584da3d778d3.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\117.wav
+data\lp4k\lpdev_vits\Speaker_05_b3f4317d1f99.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\12.wav
+data\lp4k\lpdev_vits\Speaker_05_905740d6561e.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\128.wav
+data\lp4k\lpdev_vits\Speaker_05_89543fc5161d.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\129.wav
+data\lp4k\lpdev_vits\Speaker_05_4ff23020ec66.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\13.wav
+data\lp4k\lpdev_vits\Speaker_05_26a13f5ef77e.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\138.wav
+data\lp4k\lpdev_vits\Speaker_05_cb400b9a002d.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\139.wav
+data\lp4k\lpdev_vits\Speaker_05_12cf3af18a7e.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\14.wav
+data\lp4k\lpdev_vits\Speaker_05_c16448284941.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\15.wav
+data\lp4k\lpdev_vits\Speaker_05_581132a5daa6.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\16.wav
+data\lp4k\lpdev_vits\Speaker_05_f5356a6e1725.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\17.wav
+data\lp4k\lpdev_vits\Speaker_05_ad5e540f8ad3.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\202.wav
+data\lp4k\lpdev_vits\Speaker_05_74d15bd0a489.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\216.wav
+data\lp4k\lpdev_vits\Speaker_05_bcd52834e720.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\248.wav
+data\lp4k\lpdev_vits\Speaker_05_1de9acfc4bdb.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\249.wav
+data\lp4k\lpdev_vits\Speaker_05_0d1fb17f031e.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\258.wav
+data\lp4k\lpdev_vits\Speaker_05_66d995d7ba9d.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\259.wav
+data\lp4k\lpdev_vits\Speaker_05_b32311e61d6b.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\260.wav
+data\lp4k\lpdev_vits\Speaker_05_cd5f2f84b6fe.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\261.wav
+data\lp4k\lpdev_vits\Speaker_05_c104b97b8d2e.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\262.wav
+data\lp4k\lpdev_vits\Speaker_05_1d6e74a7f191.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\263.wav
+data\lp4k\lpdev_vits\Speaker_05_bfae7fcae878.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\264.wav
+data\lp4k\lpdev_vits\Speaker_05_853cef1f85da.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\265.wav
+data\lp4k\lpdev_vits\Speaker_05_76950f4a11f2.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\266.wav
+data\lp4k\lpdev_vits\Speaker_05_ae79a264d0c2.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\267.wav
+data\lp4k\lpdev_vits\Speaker_05_6bc76ffaa148.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\270.wav
+data\lp4k\lpdev_vits\Speaker_05_ef1156359dee.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\271.wav
+data\lp4k\lpdev_vits\Speaker_05_d8f3cfb80f97.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\272.wav
+data\lp4k\lpdev_vits\Speaker_05_c25957b55f20.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\273.wav
+data\lp4k\lpdev_vits\Speaker_05_05db30a9604e.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\274.wav
+data\lp4k\lpdev_vits\Speaker_05_133d06ff62c5.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\275.wav
+data\lp4k\lpdev_vits\Speaker_05_dcae60115f2e.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\276.wav
+data\lp4k\lpdev_vits\Speaker_05_88818206c02f.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\277.wav
+data\lp4k\lpdev_vits\Speaker_05_3f28f9586995.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\28.wav
+data\lp4k\lpdev_vits\Speaker_05_189ca7d0e3f4.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\288.wav
+data\lp4k\lpdev_vits\Speaker_05_d99dfd280066.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\289.wav
+data\lp4k\lpdev_vits\Speaker_05_704a67f82d88.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\29.wav
+data\lp4k\lpdev_vits\Speaker_05_9383c5825a6f.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\298.wav
+data\lp4k\lpdev_vits\Speaker_05_2c4aa55cf956.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\299.wav
+data\lp4k\lpdev_vits\Speaker_05_70258c724dbe.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\300.wav
+data\lp4k\lpdev_vits\Speaker_05_a0a989d76508.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\301.wav
+data\lp4k\lpdev_vits\Speaker_05_7eecf8955b5c.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\302.wav
+data\lp4k\lpdev_vits\Speaker_05_c21c7d959540.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\303.wav
+data\lp4k\lpdev_vits\Speaker_05_72fdf65fd848.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\304.wav
+data\lp4k\lpdev_vits\Speaker_05_56616b2b0ed6.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\305.wav
+data\lp4k\lpdev_vits\Speaker_05_70bcb36b4c70.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\306.wav
+data\lp4k\lpdev_vits\Speaker_05_af9a815f01cf.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\307.wav
+data\lp4k\lpdev_vits\Speaker_05_4bc0bdc87766.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\310.wav
+data\lp4k\lpdev_vits\Speaker_05_ce0a754be993.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\311.wav
+data\lp4k\lpdev_vits\Speaker_05_52b0b840efcb.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\312.wav
+data\lp4k\lpdev_vits\Speaker_05_1fe313ef3b46.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\313.wav
+data\lp4k\lpdev_vits\Speaker_05_ec13944fffc3.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\314.wav
+data\lp4k\lpdev_vits\Speaker_05_2a7839003bed.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\315.wav
+data\lp4k\lpdev_vits\Speaker_05_3c829e930171.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\316.wav
+data\lp4k\lpdev_vits\Speaker_05_cc79b4a78971.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\317.wav
+data\lp4k\lpdev_vits\Speaker_05_48dc633168cf.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\328.wav
+data\lp4k\lpdev_vits\Speaker_05_6eb7cd2368c4.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\329.wav
+data\lp4k\lpdev_vits\Speaker_05_b9632b75f4b8.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\338.wav
+data\lp4k\lpdev_vits\Speaker_05_5f1ea67c2fc1.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\339.wav
+data\lp4k\lpdev_vits\Speaker_05_2a5f751c92de.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\38.wav
+data\lp4k\lpdev_vits\Speaker_05_1fa926271664.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\39.wav
+data\lp4k\lpdev_vits\Speaker_05_dc89b8aff56d.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\448.wav
+data\lp4k\lpdev_vits\Speaker_05_beb19e2f5ea1.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\449.wav
+data\lp4k\lpdev_vits\Speaker_05_9083ed32a815.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\458.wav
+data\lp4k\lpdev_vits\Speaker_05_f00b273d3c73.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\459.wav
+data\lp4k\lpdev_vits\Speaker_05_5cfe91219e2b.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\460.wav
+data\lp4k\lpdev_vits\Speaker_05_a75b2012055d.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\461.wav
+data\lp4k\lpdev_vits\Speaker_05_dff793400080.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\462.wav
+data\lp4k\lpdev_vits\Speaker_05_b4a8b69cf918.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\463.wav
+data\lp4k\lpdev_vits\Speaker_05_6fbb653ae84a.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\464.wav
+data\lp4k\lpdev_vits\Speaker_05_28c7b0b36e8c.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\465.wav
+data\lp4k\lpdev_vits\Speaker_05_4d3c5277bde4.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\466.wav
+data\lp4k\lpdev_vits\Speaker_05_48cab062510c.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\467.wav
+data\lp4k\lpdev_vits\Speaker_05_4ab0ed05ee68.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\470.wav
+data\lp4k\lpdev_vits\Speaker_05_6b9173421efd.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\471.wav
+data\lp4k\lpdev_vits\Speaker_05_d2e0161faf9c.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\472.wav
+data\lp4k\lpdev_vits\Speaker_05_3112c36c3361.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\473.wav
+data\lp4k\lpdev_vits\Speaker_05_1bdcd8aca1d3.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\474.wav
+data\lp4k\lpdev_vits\Speaker_05_72dc8da0017a.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\475.wav
+data\lp4k\lpdev_vits\Speaker_05_e00965b110ad.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\476.wav
+data\lp4k\lpdev_vits\Speaker_05_415412c9df9d.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\477.wav
+data\lp4k\lpdev_vits\Speaker_05_18ead93fcadb.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\488.wav
+data\lp4k\lpdev_vits\Speaker_05_bf50c761245b.wav,spoof,vits,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_05\489.wav
+data\lp4k\lpdev_vits\Speaker_13_fced1f7065a7.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\10.wav
+data\lp4k\lpdev_vits\Speaker_13_6b18d8c917cb.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\100.wav
+data\lp4k\lpdev_vits\Speaker_13_be5ccf771116.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\101.wav
+data\lp4k\lpdev_vits\Speaker_13_729d9f59b31b.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\102.wav
+data\lp4k\lpdev_vits\Speaker_13_6c07aef09827.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\103.wav
+data\lp4k\lpdev_vits\Speaker_13_c1ee4a948702.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\104.wav
+data\lp4k\lpdev_vits\Speaker_13_7d4aae523d5e.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\105.wav
+data\lp4k\lpdev_vits\Speaker_13_9310d3973f72.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\106.wav
+data\lp4k\lpdev_vits\Speaker_13_648f962cc812.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\107.wav
+data\lp4k\lpdev_vits\Speaker_13_6379e0cc9529.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\11.wav
+data\lp4k\lpdev_vits\Speaker_13_d214ec9c8203.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\110.wav
+data\lp4k\lpdev_vits\Speaker_13_e087d6014772.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\111.wav
+data\lp4k\lpdev_vits\Speaker_13_341ad13c7dd6.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\112.wav
+data\lp4k\lpdev_vits\Speaker_13_becac7ec483c.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\113.wav
+data\lp4k\lpdev_vits\Speaker_13_18cdd9140fca.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\114.wav
+data\lp4k\lpdev_vits\Speaker_13_a0b08f7fe12f.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\115.wav
+data\lp4k\lpdev_vits\Speaker_13_5017b431fa00.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\116.wav
+data\lp4k\lpdev_vits\Speaker_13_13e2ded8930c.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\117.wav
+data\lp4k\lpdev_vits\Speaker_13_cd390a45c384.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\12.wav
+data\lp4k\lpdev_vits\Speaker_13_28df98f26c9e.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\128.wav
+data\lp4k\lpdev_vits\Speaker_13_01c561447c80.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\129.wav
+data\lp4k\lpdev_vits\Speaker_13_99ebfbeb2a61.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\13.wav
+data\lp4k\lpdev_vits\Speaker_13_c1b0631e567b.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\138.wav
+data\lp4k\lpdev_vits\Speaker_13_0238afcd9b92.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\139.wav
+data\lp4k\lpdev_vits\Speaker_13_c31daa421bc8.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\14.wav
+data\lp4k\lpdev_vits\Speaker_13_983b27f8e4f5.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\15.wav
+data\lp4k\lpdev_vits\Speaker_13_8ba7e23568ae.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\16.wav
+data\lp4k\lpdev_vits\Speaker_13_89e61d913400.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\17.wav
+data\lp4k\lpdev_vits\Speaker_13_65baf42f08c2.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\202.wav
+data\lp4k\lpdev_vits\Speaker_13_13d020da8954.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\216.wav
+data\lp4k\lpdev_vits\Speaker_13_347cfd01eb8d.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\248.wav
+data\lp4k\lpdev_vits\Speaker_13_469ee7980631.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\249.wav
+data\lp4k\lpdev_vits\Speaker_13_af0a0d83d2c0.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\258.wav
+data\lp4k\lpdev_vits\Speaker_13_59930b16d48e.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\259.wav
+data\lp4k\lpdev_vits\Speaker_13_baac296f7d0d.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\260.wav
+data\lp4k\lpdev_vits\Speaker_13_766a134836e9.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\261.wav
+data\lp4k\lpdev_vits\Speaker_13_9d2f8db63f96.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\262.wav
+data\lp4k\lpdev_vits\Speaker_13_15ffdcf0c90e.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\263.wav
+data\lp4k\lpdev_vits\Speaker_13_9d8d11c352b0.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\264.wav
+data\lp4k\lpdev_vits\Speaker_13_0bcdf2393eac.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\265.wav
+data\lp4k\lpdev_vits\Speaker_13_c1d1c30aa373.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\266.wav
+data\lp4k\lpdev_vits\Speaker_13_4ad848f24e0c.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\267.wav
+data\lp4k\lpdev_vits\Speaker_13_85124aae1d99.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\270.wav
+data\lp4k\lpdev_vits\Speaker_13_4c743ebbec5a.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\271.wav
+data\lp4k\lpdev_vits\Speaker_13_c86f5e8145ff.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\272.wav
+data\lp4k\lpdev_vits\Speaker_13_8fedebc061aa.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\273.wav
+data\lp4k\lpdev_vits\Speaker_13_8c64ac56ea6c.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\274.wav
+data\lp4k\lpdev_vits\Speaker_13_8891e8931714.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\275.wav
+data\lp4k\lpdev_vits\Speaker_13_c88e1823090e.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\276.wav
+data\lp4k\lpdev_vits\Speaker_13_338774378ac6.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\277.wav
+data\lp4k\lpdev_vits\Speaker_13_8ee9d05b5d5e.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\28.wav
+data\lp4k\lpdev_vits\Speaker_13_1d52ccaad051.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\288.wav
+data\lp4k\lpdev_vits\Speaker_13_e95a63d96ae5.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\289.wav
+data\lp4k\lpdev_vits\Speaker_13_fe7176126960.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\29.wav
+data\lp4k\lpdev_vits\Speaker_13_a37d1e8b6046.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\298.wav
+data\lp4k\lpdev_vits\Speaker_13_44739b7a614e.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\299.wav
+data\lp4k\lpdev_vits\Speaker_13_4a06aaa3608a.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\300.wav
+data\lp4k\lpdev_vits\Speaker_13_9f5804641c1a.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\301.wav
+data\lp4k\lpdev_vits\Speaker_13_2bee18969d3f.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\302.wav
+data\lp4k\lpdev_vits\Speaker_13_93ea84f63b31.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\303.wav
+data\lp4k\lpdev_vits\Speaker_13_ee5e4c3c1a8f.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\304.wav
+data\lp4k\lpdev_vits\Speaker_13_3e016239d2e5.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\305.wav
+data\lp4k\lpdev_vits\Speaker_13_8bcce0e0c316.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\306.wav
+data\lp4k\lpdev_vits\Speaker_13_a88e6ab337ca.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\307.wav
+data\lp4k\lpdev_vits\Speaker_13_692be71709d2.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\310.wav
+data\lp4k\lpdev_vits\Speaker_13_cafc7746a4ac.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\311.wav
+data\lp4k\lpdev_vits\Speaker_13_1fe32edcf841.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\312.wav
+data\lp4k\lpdev_vits\Speaker_13_3ac5dd23d6e5.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\313.wav
+data\lp4k\lpdev_vits\Speaker_13_8c0bc727169e.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\314.wav
+data\lp4k\lpdev_vits\Speaker_13_5c8ddf555262.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\315.wav
+data\lp4k\lpdev_vits\Speaker_13_e02825d04558.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\316.wav
+data\lp4k\lpdev_vits\Speaker_13_366fc7d2d235.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\317.wav
+data\lp4k\lpdev_vits\Speaker_13_2bdff4b4e25c.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\328.wav
+data\lp4k\lpdev_vits\Speaker_13_90b853d612f9.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\329.wav
+data\lp4k\lpdev_vits\Speaker_13_05490d9b0768.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\338.wav
+data\lp4k\lpdev_vits\Speaker_13_d06ba2a609d1.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\339.wav
+data\lp4k\lpdev_vits\Speaker_13_89e4b3c39258.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\38.wav
+data\lp4k\lpdev_vits\Speaker_13_4f270b7141a5.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\39.wav
+data\lp4k\lpdev_vits\Speaker_13_f3dc42b01635.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\448.wav
+data\lp4k\lpdev_vits\Speaker_13_caffa223b995.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\449.wav
+data\lp4k\lpdev_vits\Speaker_13_111e49e5159c.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\458.wav
+data\lp4k\lpdev_vits\Speaker_13_420b8cae93a6.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\459.wav
+data\lp4k\lpdev_vits\Speaker_13_f158b63551b9.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\460.wav
+data\lp4k\lpdev_vits\Speaker_13_838d19d83689.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\461.wav
+data\lp4k\lpdev_vits\Speaker_13_2c2b5451c434.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\462.wav
+data\lp4k\lpdev_vits\Speaker_13_d9f2ef2fe196.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\463.wav
+data\lp4k\lpdev_vits\Speaker_13_22abe5ef9b68.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\464.wav
+data\lp4k\lpdev_vits\Speaker_13_ece139875cfd.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\465.wav
+data\lp4k\lpdev_vits\Speaker_13_a744881cc46c.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\466.wav
+data\lp4k\lpdev_vits\Speaker_13_a2566781f125.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\467.wav
+data\lp4k\lpdev_vits\Speaker_13_91148d126cf1.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\470.wav
+data\lp4k\lpdev_vits\Speaker_13_80bbd8ff0716.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\471.wav
+data\lp4k\lpdev_vits\Speaker_13_4166644741e6.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\472.wav
+data\lp4k\lpdev_vits\Speaker_13_5dc99b543160.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\473.wav
+data\lp4k\lpdev_vits\Speaker_13_8d352d06ab8e.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\474.wav
+data\lp4k\lpdev_vits\Speaker_13_0a272c3e41fc.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\475.wav
+data\lp4k\lpdev_vits\Speaker_13_628a043f972b.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\476.wav
+data\lp4k\lpdev_vits\Speaker_13_c5b8334e12ce.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\477.wav
+data\lp4k\lpdev_vits\Speaker_13_d19452b84276.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\488.wav
+data\lp4k\lpdev_vits\Speaker_13_f917bcd80079.wav,spoof,vits,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_TTS\Speaker_13\489.wav
+data\lp4k\lpdev_tacotron\Speaker_05_7d10feccf267.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\10.wav
+data\lp4k\lpdev_tacotron\Speaker_05_a0d6daac4229.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\100.wav
+data\lp4k\lpdev_tacotron\Speaker_05_4620ffb34c6c.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\101.wav
+data\lp4k\lpdev_tacotron\Speaker_05_7c62e40c705c.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\102.wav
+data\lp4k\lpdev_tacotron\Speaker_05_bca8d42f6ac4.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\103.wav
+data\lp4k\lpdev_tacotron\Speaker_05_ec87ba06e875.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\104.wav
+data\lp4k\lpdev_tacotron\Speaker_05_783a8a0f5fa1.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\105.wav
+data\lp4k\lpdev_tacotron\Speaker_05_4fab34de0fe4.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\106.wav
+data\lp4k\lpdev_tacotron\Speaker_05_fe623336f1d1.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\107.wav
+data\lp4k\lpdev_tacotron\Speaker_05_eb1c3ad03f11.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\11.wav
+data\lp4k\lpdev_tacotron\Speaker_05_91ba16f42bab.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\110.wav
+data\lp4k\lpdev_tacotron\Speaker_05_adfeaafef95f.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\111.wav
+data\lp4k\lpdev_tacotron\Speaker_05_a5c55a584de8.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\112.wav
+data\lp4k\lpdev_tacotron\Speaker_05_c9b17ed3bded.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\113.wav
+data\lp4k\lpdev_tacotron\Speaker_05_4f647e63c6cf.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\114.wav
+data\lp4k\lpdev_tacotron\Speaker_05_796c173f25ab.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\115.wav
+data\lp4k\lpdev_tacotron\Speaker_05_5f1ccc6b5a84.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\116.wav
+data\lp4k\lpdev_tacotron\Speaker_05_50ad6b4c3a99.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\117.wav
+data\lp4k\lpdev_tacotron\Speaker_05_58fcf883e3a0.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\12.wav
+data\lp4k\lpdev_tacotron\Speaker_05_6a17d7a96af0.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\128.wav
+data\lp4k\lpdev_tacotron\Speaker_05_ee55afcb705b.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\129.wav
+data\lp4k\lpdev_tacotron\Speaker_05_e971cff1430e.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\13.wav
+data\lp4k\lpdev_tacotron\Speaker_05_4a4cc4a0e424.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\138.wav
+data\lp4k\lpdev_tacotron\Speaker_05_56bb102026ff.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\139.wav
+data\lp4k\lpdev_tacotron\Speaker_05_cf7eaf05ec80.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\14.wav
+data\lp4k\lpdev_tacotron\Speaker_05_638938d7d7c1.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\15.wav
+data\lp4k\lpdev_tacotron\Speaker_05_b26e13760825.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\16.wav
+data\lp4k\lpdev_tacotron\Speaker_05_71e7a1cfa7c5.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\17.wav
+data\lp4k\lpdev_tacotron\Speaker_05_53f08edbae66.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\216.wav
+data\lp4k\lpdev_tacotron\Speaker_05_10b562efc3cc.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\248.wav
+data\lp4k\lpdev_tacotron\Speaker_05_c938e88d245e.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\249.wav
+data\lp4k\lpdev_tacotron\Speaker_05_bf799214badd.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\258.wav
+data\lp4k\lpdev_tacotron\Speaker_05_22c701dadd98.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\259.wav
+data\lp4k\lpdev_tacotron\Speaker_05_46fd5e07ea53.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\260.wav
+data\lp4k\lpdev_tacotron\Speaker_05_401e1205922d.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\261.wav
+data\lp4k\lpdev_tacotron\Speaker_05_61737b0f52e7.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\262.wav
+data\lp4k\lpdev_tacotron\Speaker_05_857688d615a7.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\263.wav
+data\lp4k\lpdev_tacotron\Speaker_05_c8e811558d0b.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\264.wav
+data\lp4k\lpdev_tacotron\Speaker_05_eefecce6d57b.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\265.wav
+data\lp4k\lpdev_tacotron\Speaker_05_9dba4c347566.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\266.wav
+data\lp4k\lpdev_tacotron\Speaker_05_e790708f11a8.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\267.wav
+data\lp4k\lpdev_tacotron\Speaker_05_5b3506c5bebb.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\270.wav
+data\lp4k\lpdev_tacotron\Speaker_05_e5780f7eced0.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\271.wav
+data\lp4k\lpdev_tacotron\Speaker_05_08aaf6c8dcff.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\272.wav
+data\lp4k\lpdev_tacotron\Speaker_05_6126235f2355.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\273.wav
+data\lp4k\lpdev_tacotron\Speaker_05_165882d2bd05.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\274.wav
+data\lp4k\lpdev_tacotron\Speaker_05_000e04db1b12.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\275.wav
+data\lp4k\lpdev_tacotron\Speaker_05_d23ca356412e.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\276.wav
+data\lp4k\lpdev_tacotron\Speaker_05_8db5c168d897.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\277.wav
+data\lp4k\lpdev_tacotron\Speaker_05_0c179421b749.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\28.wav
+data\lp4k\lpdev_tacotron\Speaker_05_921700a1d2d1.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\288.wav
+data\lp4k\lpdev_tacotron\Speaker_05_f0544f95f56b.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\289.wav
+data\lp4k\lpdev_tacotron\Speaker_05_6172574ba8f3.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\29.wav
+data\lp4k\lpdev_tacotron\Speaker_05_64b44d18b55f.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\298.wav
+data\lp4k\lpdev_tacotron\Speaker_05_0b18c9a3645d.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\299.wav
+data\lp4k\lpdev_tacotron\Speaker_05_8e6fa79ede9a.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\300.wav
+data\lp4k\lpdev_tacotron\Speaker_05_0816a431fc1d.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\301.wav
+data\lp4k\lpdev_tacotron\Speaker_05_80aabed355af.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\302.wav
+data\lp4k\lpdev_tacotron\Speaker_05_2ee0789e728a.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\303.wav
+data\lp4k\lpdev_tacotron\Speaker_05_df8d0052b394.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\304.wav
+data\lp4k\lpdev_tacotron\Speaker_05_7103ac546c83.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\305.wav
+data\lp4k\lpdev_tacotron\Speaker_05_5d385dbc4c26.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\306.wav
+data\lp4k\lpdev_tacotron\Speaker_05_2e0abf41fcab.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\307.wav
+data\lp4k\lpdev_tacotron\Speaker_05_ff8a80964af8.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\310.wav
+data\lp4k\lpdev_tacotron\Speaker_05_c19402afb0c8.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\311.wav
+data\lp4k\lpdev_tacotron\Speaker_05_f26df3ebbf1a.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\312.wav
+data\lp4k\lpdev_tacotron\Speaker_05_20bc9eb0641f.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\313.wav
+data\lp4k\lpdev_tacotron\Speaker_05_8b62bab23790.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\314.wav
+data\lp4k\lpdev_tacotron\Speaker_05_1fa2c3bdd6a0.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\315.wav
+data\lp4k\lpdev_tacotron\Speaker_05_5db0c2939dd5.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\316.wav
+data\lp4k\lpdev_tacotron\Speaker_05_3c856c54b393.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\317.wav
+data\lp4k\lpdev_tacotron\Speaker_05_8e5af7a6c1b8.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\328.wav
+data\lp4k\lpdev_tacotron\Speaker_05_54cbf515f191.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\329.wav
+data\lp4k\lpdev_tacotron\Speaker_05_808b38b26fd4.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\338.wav
+data\lp4k\lpdev_tacotron\Speaker_05_4f44bacdb886.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\339.wav
+data\lp4k\lpdev_tacotron\Speaker_05_b71ee83771e1.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\38.wav
+data\lp4k\lpdev_tacotron\Speaker_05_77d89ba6a388.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\39.wav
+data\lp4k\lpdev_tacotron\Speaker_05_a0191814a698.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\448.wav
+data\lp4k\lpdev_tacotron\Speaker_05_a78816a0b80c.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\449.wav
+data\lp4k\lpdev_tacotron\Speaker_05_2de665d993ee.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\458.wav
+data\lp4k\lpdev_tacotron\Speaker_05_0dcef3488982.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\459.wav
+data\lp4k\lpdev_tacotron\Speaker_05_7885db763ddc.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\460.wav
+data\lp4k\lpdev_tacotron\Speaker_05_5f2f3b4b2437.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\461.wav
+data\lp4k\lpdev_tacotron\Speaker_05_160d3df2fb0b.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\462.wav
+data\lp4k\lpdev_tacotron\Speaker_05_3d38b9e9e537.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\463.wav
+data\lp4k\lpdev_tacotron\Speaker_05_f07d9dad2f56.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\464.wav
+data\lp4k\lpdev_tacotron\Speaker_05_f67a42cdd1f1.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\465.wav
+data\lp4k\lpdev_tacotron\Speaker_05_20dd0118b18f.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\466.wav
+data\lp4k\lpdev_tacotron\Speaker_05_ed6e42deac9d.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\467.wav
+data\lp4k\lpdev_tacotron\Speaker_05_e83b12ebc76f.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\470.wav
+data\lp4k\lpdev_tacotron\Speaker_05_d1d68efc9f39.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\471.wav
+data\lp4k\lpdev_tacotron\Speaker_05_323556384ef9.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\472.wav
+data\lp4k\lpdev_tacotron\Speaker_05_44238194df7f.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\473.wav
+data\lp4k\lpdev_tacotron\Speaker_05_61344a22bdd9.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\474.wav
+data\lp4k\lpdev_tacotron\Speaker_05_32f5c857574b.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\475.wav
+data\lp4k\lpdev_tacotron\Speaker_05_2a4e6e2e9c8b.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\476.wav
+data\lp4k\lpdev_tacotron\Speaker_05_01ea57718adb.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\477.wav
+data\lp4k\lpdev_tacotron\Speaker_05_316b24aee13b.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\488.wav
+data\lp4k\lpdev_tacotron\Speaker_05_a524707f0096.wav,spoof,tacotron,Speaker_05,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_05\489.wav
+data\lp4k\lpdev_tacotron\Speaker_13_1a11e706a2db.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\10.wav
+data\lp4k\lpdev_tacotron\Speaker_13_b5e7da8868fc.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\100.wav
+data\lp4k\lpdev_tacotron\Speaker_13_e7baaafd5d41.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\101.wav
+data\lp4k\lpdev_tacotron\Speaker_13_c2d2f0ac5613.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\102.wav
+data\lp4k\lpdev_tacotron\Speaker_13_f9428f859f7e.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\103.wav
+data\lp4k\lpdev_tacotron\Speaker_13_3420a3ed351d.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\104.wav
+data\lp4k\lpdev_tacotron\Speaker_13_de7f70b3f69a.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\105.wav
+data\lp4k\lpdev_tacotron\Speaker_13_901b05d49a2a.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\106.wav
+data\lp4k\lpdev_tacotron\Speaker_13_c343109bcde4.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\107.wav
+data\lp4k\lpdev_tacotron\Speaker_13_f960a578b783.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\11.wav
+data\lp4k\lpdev_tacotron\Speaker_13_38e00481b938.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\110.wav
+data\lp4k\lpdev_tacotron\Speaker_13_cd921a781562.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\111.wav
+data\lp4k\lpdev_tacotron\Speaker_13_67836e985db9.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\112.wav
+data\lp4k\lpdev_tacotron\Speaker_13_8e2e3ec594d6.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\113.wav
+data\lp4k\lpdev_tacotron\Speaker_13_3c12a8459625.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\114.wav
+data\lp4k\lpdev_tacotron\Speaker_13_2aa322e8e962.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\115.wav
+data\lp4k\lpdev_tacotron\Speaker_13_55170fe8f881.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\116.wav
+data\lp4k\lpdev_tacotron\Speaker_13_0953b9ee9c5d.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\117.wav
+data\lp4k\lpdev_tacotron\Speaker_13_c623320e685d.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\12.wav
+data\lp4k\lpdev_tacotron\Speaker_13_cd22efc41f17.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\128.wav
+data\lp4k\lpdev_tacotron\Speaker_13_d2498580a2a2.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\129.wav
+data\lp4k\lpdev_tacotron\Speaker_13_948dfb0cdb91.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\13.wav
+data\lp4k\lpdev_tacotron\Speaker_13_937b08e46f15.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\138.wav
+data\lp4k\lpdev_tacotron\Speaker_13_849608b593b7.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\139.wav
+data\lp4k\lpdev_tacotron\Speaker_13_ed55a7d503f3.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\14.wav
+data\lp4k\lpdev_tacotron\Speaker_13_8ed05193d29e.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\15.wav
+data\lp4k\lpdev_tacotron\Speaker_13_494203ad920f.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\16.wav
+data\lp4k\lpdev_tacotron\Speaker_13_51d9f1ace590.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\17.wav
+data\lp4k\lpdev_tacotron\Speaker_13_c598cf2f46ce.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\202.wav
+data\lp4k\lpdev_tacotron\Speaker_13_3cc64b03298c.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\216.wav
+data\lp4k\lpdev_tacotron\Speaker_13_4a517d7e345d.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\248.wav
+data\lp4k\lpdev_tacotron\Speaker_13_a1338128dc3e.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\249.wav
+data\lp4k\lpdev_tacotron\Speaker_13_713332eddbde.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\258.wav
+data\lp4k\lpdev_tacotron\Speaker_13_a89a9c75f5df.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\259.wav
+data\lp4k\lpdev_tacotron\Speaker_13_5ee3ce529e56.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\260.wav
+data\lp4k\lpdev_tacotron\Speaker_13_c79629f69ab9.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\261.wav
+data\lp4k\lpdev_tacotron\Speaker_13_5f002f5901d9.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\262.wav
+data\lp4k\lpdev_tacotron\Speaker_13_63d778fce673.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\263.wav
+data\lp4k\lpdev_tacotron\Speaker_13_8d3d43ad1edc.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\264.wav
+data\lp4k\lpdev_tacotron\Speaker_13_febe163d61aa.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\265.wav
+data\lp4k\lpdev_tacotron\Speaker_13_7657381569a2.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\266.wav
+data\lp4k\lpdev_tacotron\Speaker_13_9f6af39d72f7.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\267.wav
+data\lp4k\lpdev_tacotron\Speaker_13_9c8e77e0bce1.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\270.wav
+data\lp4k\lpdev_tacotron\Speaker_13_10e284532c81.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\271.wav
+data\lp4k\lpdev_tacotron\Speaker_13_083dcb5f3a31.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\272.wav
+data\lp4k\lpdev_tacotron\Speaker_13_ed43ff6735f1.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\273.wav
+data\lp4k\lpdev_tacotron\Speaker_13_84fe9f5ca7a4.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\274.wav
+data\lp4k\lpdev_tacotron\Speaker_13_cd05de0a0da8.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\275.wav
+data\lp4k\lpdev_tacotron\Speaker_13_cd1a0d0b696d.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\276.wav
+data\lp4k\lpdev_tacotron\Speaker_13_03e6fe5b4226.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\277.wav
+data\lp4k\lpdev_tacotron\Speaker_13_f70f1be49050.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\28.wav
+data\lp4k\lpdev_tacotron\Speaker_13_259eeaecacfd.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\288.wav
+data\lp4k\lpdev_tacotron\Speaker_13_98fb7dfcc645.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\289.wav
+data\lp4k\lpdev_tacotron\Speaker_13_9a6be85bb7d3.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\29.wav
+data\lp4k\lpdev_tacotron\Speaker_13_6fa8b98602bf.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\298.wav
+data\lp4k\lpdev_tacotron\Speaker_13_2cb56c5f94de.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\299.wav
+data\lp4k\lpdev_tacotron\Speaker_13_db50e9b726f8.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\300.wav
+data\lp4k\lpdev_tacotron\Speaker_13_3c9917411066.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\301.wav
+data\lp4k\lpdev_tacotron\Speaker_13_9d6284e31e01.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\302.wav
+data\lp4k\lpdev_tacotron\Speaker_13_5fab9dc553b1.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\303.wav
+data\lp4k\lpdev_tacotron\Speaker_13_ed049cbfb611.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\304.wav
+data\lp4k\lpdev_tacotron\Speaker_13_02aa75c88d04.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\305.wav
+data\lp4k\lpdev_tacotron\Speaker_13_9bd887f99846.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\306.wav
+data\lp4k\lpdev_tacotron\Speaker_13_c56731c61713.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\307.wav
+data\lp4k\lpdev_tacotron\Speaker_13_26f9860a4e47.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\310.wav
+data\lp4k\lpdev_tacotron\Speaker_13_f2f6aeef2815.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\311.wav
+data\lp4k\lpdev_tacotron\Speaker_13_1c5990a9a0d7.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\312.wav
+data\lp4k\lpdev_tacotron\Speaker_13_d80783b94abf.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\313.wav
+data\lp4k\lpdev_tacotron\Speaker_13_2ce57a98195c.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\314.wav
+data\lp4k\lpdev_tacotron\Speaker_13_b3deab9f84be.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\315.wav
+data\lp4k\lpdev_tacotron\Speaker_13_b6ae0b3f05e6.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\316.wav
+data\lp4k\lpdev_tacotron\Speaker_13_a26afe4ad1e5.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\317.wav
+data\lp4k\lpdev_tacotron\Speaker_13_d5ddd5d9021d.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\328.wav
+data\lp4k\lpdev_tacotron\Speaker_13_98eefae2a0bc.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\329.wav
+data\lp4k\lpdev_tacotron\Speaker_13_ed73c91f9c3b.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\338.wav
+data\lp4k\lpdev_tacotron\Speaker_13_7ff84749091d.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\339.wav
+data\lp4k\lpdev_tacotron\Speaker_13_09215ee73df4.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\38.wav
+data\lp4k\lpdev_tacotron\Speaker_13_b09e0be0c7d3.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\39.wav
+data\lp4k\lpdev_tacotron\Speaker_13_2b209fb7453f.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\448.wav
+data\lp4k\lpdev_tacotron\Speaker_13_66a8161c6d56.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\449.wav
+data\lp4k\lpdev_tacotron\Speaker_13_92b2f7fdab20.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\458.wav
+data\lp4k\lpdev_tacotron\Speaker_13_f111022049de.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\459.wav
+data\lp4k\lpdev_tacotron\Speaker_13_3624ba5efc00.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\460.wav
+data\lp4k\lpdev_tacotron\Speaker_13_1573dcb5bc77.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\461.wav
+data\lp4k\lpdev_tacotron\Speaker_13_c471096f8cc0.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\462.wav
+data\lp4k\lpdev_tacotron\Speaker_13_832c77700e33.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\463.wav
+data\lp4k\lpdev_tacotron\Speaker_13_dc807d415ad1.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\464.wav
+data\lp4k\lpdev_tacotron\Speaker_13_a93a02d689d6.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\465.wav
+data\lp4k\lpdev_tacotron\Speaker_13_fd2821e1aada.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\466.wav
+data\lp4k\lpdev_tacotron\Speaker_13_0f98615c1f97.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\467.wav
+data\lp4k\lpdev_tacotron\Speaker_13_c770d62edd37.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\470.wav
+data\lp4k\lpdev_tacotron\Speaker_13_4ce5b335f5e7.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\471.wav
+data\lp4k\lpdev_tacotron\Speaker_13_8300b802265a.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\472.wav
+data\lp4k\lpdev_tacotron\Speaker_13_4efa6f3876b7.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\473.wav
+data\lp4k\lpdev_tacotron\Speaker_13_3bc4eb79a04b.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\474.wav
+data\lp4k\lpdev_tacotron\Speaker_13_ad0623cd7010.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\475.wav
+data\lp4k\lpdev_tacotron\Speaker_13_7408998f99b3.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\476.wav
+data\lp4k\lpdev_tacotron\Speaker_13_16e4f5c5182f.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\477.wav
+data\lp4k\lpdev_tacotron\Speaker_13_de7f0b018eb6.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\488.wav
+data\lp4k\lpdev_tacotron\Speaker_13_dbe5fa5869b4.wav,spoof,tacotron,Speaker_13,dev,original,data\urdu_deepfake\Spoofed_Tacotron\Speaker_13\489.wav

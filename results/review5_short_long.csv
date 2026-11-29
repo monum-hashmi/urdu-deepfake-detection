@@ -1,0 +1,15 @@
+setting,length,eer,n_real,n_fake
+aasistL-pretrained,long (>=4 s),65.36,773.0,1884.0
+aasistL-pretrained,short (<4 s),67.99,26.0,68.0
+aasistL_noaug,long (>=4 s),37.56,773.0,1884.0
+aasistL_noaug,short (<4 s),28.56,26.0,68.0
+lcnn_noaug,long (>=4 s),52.84,773.0,1884.0
+lcnn_noaug,short (<4 s),47.98,26.0,68.0
+ssl-whisper_noaug,long (>=4 s),16.72,773.0,1884.0
+ssl-whisper_noaug,short (<4 s),10.03,26.0,68.0
+ssl-xlsr_noaug,long (>=4 s),2.56,773.0,1884.0
+ssl-xlsr_noaug,short (<4 s),3.39,26.0,68.0
+ssl-xlsr_noaug_layer5,long (>=4 s),0.02,773.0,1884.0
+ssl-xlsr_noaug_layer5,short (<4 s),0.0,26.0,68.0
+ssl-xlsrnopad_noaug,long (>=4 s),3.0,773.0,1884.0
+ssl-xlsrnopad_noaug,short (<4 s),0.0,26.0,68.0

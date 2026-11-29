@@ -1,0 +1,7 @@
+run,eer_seen,seen_fakes_accepted_at_dev_thr,seen_n_fakes,eer_unseen,unseen_fakes_accepted_at_dev_thr,unseen_n_fakes,bona_rejected_at_dev_thr,eer_parler,parler_fakes_accepted,eer_newtext,newtext_fakes_accepted
+ssl-xlsr_noaug_layer5_s0,3.755,211,799,0.051,2,1952,0,1.397,45,0.088,1
+ssl-xlsr_noaug_layer5_s1,3.692,164,799,0.0,0,1952,0,1.119,22,0.0,0
+ssl-xlsr_noaug_layer5_s2,2.816,120,799,0.0,0,1952,0,0.528,9,0.0,0
+ssl-xlsr_noaug_s0,4.38,7,799,1.241,2,1952,69,7.442,22,3.212,3
+ssl-xlsr_noaug_s1,5.945,22,799,3.468,11,1952,69,8.561,30,4.905,11
+ssl-xlsr_noaug_s2,5.757,25,799,4.114,18,1952,66,7.956,28,4.604,11
