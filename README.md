@@ -16,16 +16,20 @@ We build a speaker-disjoint protocol that mitigates known dataset shortcuts and 
 ## Key findings
 
 - **AASIST-L with its released ASVspoof weights does not transfer:** 65.3% EER on the unseen TTS. LFCC-LCNN reaches 52.7% and frozen Whisper features 16.4%.
-- **Frozen XLS-R features transfer best.** A small head on frozen XLS-R 300M reaches **2.94% EER** on unseen generators (95% cluster-bootstrap interval of the mean over seeds: 2.30–3.75%, conditional on the four test speakers). It beats every baseline (p = 0.0005, Holm-adjusted p ≤ 0.013).
+- **Frozen XLS-R features transfer best.** A small head on frozen XLS-R 300M reaches **2.94% EER** on unseen TTS configurations (95% cluster-bootstrap interval over test utterances: 2.30–3.75%, conditional on the four test speakers; seed std 1.51). It beats every baseline (paired two-sided cluster bootstrap, Holm-adjusted p = 0.026).
 - **Across five speaker partitions** (the paper split plus four folds): XLS-R 2.29 ± 1.45% unseen EER (range 0.19–3.97%), Whisper 16.87 ± 4.76%.
 - **The result holds under the controls:**
   - 4.09% when both classes pass through an identical MP3 pipeline
   - 3.69% on two extra voices from the same provider
   - 4.24% on fakes of 142 new FLEURS sentences, and 4.33% when genuine and fake speech use the same sentences
-- **A second provider is harder:** on Indic Parler-TTS (six voices) XLS-R reaches 7.99% EER (per voice 1.3–12.1%).
+- **An additional provider is harder:** on Indic Parler-TTS (six voices) XLS-R reaches 7.99% EER (per voice 1.3–12.1%).
 - **Out-of-domain false alarms vary widely:** at the development-set threshold, XLS-R rejects 13.7% of FLEURS dev speech on the paper split, but 0.6–5.0% on the other partitions and 2.9% on a gender-balanced FLEURS sample. Thresholds need checking on new data.
+- **Prompt overlap does not explain the result:** trained on half of the prompts and tested on the other half, XLS-R reaches 4.62% unseen EER, against 6.95% for a size-matched model that has seen the test prompts.
+- **Codec history:** when the genuine recordings also get the Microsoft MP3 history before the all-MP3 round trip, XLS-R reaches 3.80%.
+- **4–8 kHz band:** the unseen fakes differ from the recordings in 4–8 kHz energy, also after the MP3 controls. With every clip band-limited to 4 kHz and the head retrained, XLS-R reaches 5.29 ± 0.70% (Whisper 22.4%): the band helps, but is not the main source of the advantage.
+- **Threshold transfer is the weak point:** at the development threshold, 32% of Speaker_07's genuine speech is rejected (other test speakers 0.2–1.2%), and the normalised DCF rises from 0.077 (best threshold) to 0.167 (development threshold) on unseen TTS.
 - **The training generator matters:** XLS-R trained on VITS alone reaches 4.5% EER on unseen TTS; trained on Tacotron alone, 22.6%.
-- **Layer 5 alone** (the top-weighted layer in two of three seeds) is better than the learned weighting on unseen TTS (0.02%), new text and Parler, but weaker on VITS. The learned weighting is a reasonable default, not a proven necessity.
+- **Layer 5 alone** (the top-weighted layer in two of three seeds) is better than the learned weighting on unseen TTS (0.02%), new text and Parler, but weaker on VITS and poorly calibrated (at the dev threshold 2.5–12.5% of Parler fakes pass, depending on the seed). It was tried after the main results, so it is reported as an ablation. The learned weighting is a reasonable default, not a proven necessity.
 
 ## Main results
 
@@ -122,7 +126,7 @@ hf download google/fleurs data/ur_pk/audio/dev.tar.gz data/ur_pk/dev.tsv --repo-
 mkdir -p data/fleurs_ur && tar -xzf data/fleurs_raw/data/ur_pk/audio/dev.tar.gz -C data/fleurs_ur
 ```
 
-The generated TTS audio is not redistributed. The Microsoft Services Agreement and the Google Terms of Service restrict using their AI output to develop, train or improve AI technology; we used this audio only as test data (never for training, model selection or thresholds). Check the providers' current terms before regenerating it. Rebuild it from the prompts in `meta/texts.csv` with `generate.py`. This needs internet access but no API keys or accounts. The online services may change, so regenerated audio may not be byte-identical to ours (generated 30 October – 10 November 2026 with edge-tts 7.3.1 and gTTS 2.5.4; dates and SHA-256 hashes in `results/round3_audio_manifest.csv`).
+The generated TTS audio is not redistributed. The Microsoft Services Agreement and the Google Terms of Service restrict using their AI output to develop, train or improve AI technology; we used this audio only as test data (never for training, model selection or thresholds). `edge-tts` and `gTTS` are unofficial clients of the Microsoft Edge Read Aloud and Google Translate text-to-speech services; we have no explicit permission for this use, so check the providers' current terms before regenerating it, at your own responsibility. Rebuild it from the prompts in `meta/texts.csv` with `generate.py`. This needs internet access but no API keys or accounts. The online services may change, so regenerated audio may not be byte-identical to ours (generated 30 October – 10 November 2026 with edge-tts 7.3.1 and gTTS 2.5.4; dates and SHA-256 hashes in `results/round3_audio_manifest.csv`).
 
 ## Reproducing the paper
 
@@ -177,6 +181,20 @@ Run every training command with `--seed 0`, `1` and `2`.
 
 The manual prompt check is in `results/manual_prompt_check.csv`.
 
+### Review round 5
+
+| Experiment | Command |
+|---|---|
+| Short/long clips, FLEURS false-alarm intervals, two-sided paired tests, per-speaker dev-threshold rates, Parler interval, DCF, layer-5 audit, prompt-text clusters (CPU) | `python review5_analysis.py` |
+| Transcript quality from cross-speaker agreement (CPU) | `python transcript_consistency.py` |
+| Prompt-disjoint training vs a size-matched control | `python round5.py prompts` |
+| Codec-history condition | `python round5.py codec`, then `prep.py`, `extract_ssl.py --clean-only`, `extract_whisper.py --clean-only`, `python round5.py score` |
+| Nuisance features after preprocessing | `python round5.py nuisance`, then `python round5_nuisance_codec.py` |
+| Band-limit to 4 kHz, test only | `python round5_lowpass.py make`, features as above, `python round5_lowpass.py score` |
+| Band-limit to 4 kHz, train, dev and test | `python round5_lp_matched.py make`, features as above, `python round5_lp_matched.py train` |
+
+Outputs: `results/review5_*` and `results/round5_*`.
+
 XLS-R feature extraction for 14,326 clips takes 4.4 minutes on the RTX 5060 Laptop GPU (fp16, batch 8). One classifier run takes about 12 seconds. Inference takes 12.2 ms per 4 s clip (batch 1, fp16, 0.66 GB peak memory). `check_files.py` removes half-written files after an interrupted run.
 
 ## Repository layout
@@ -201,6 +219,11 @@ round3.py              new text, lost prompts, operating points, speaker partiti
 textmatched.py         text-matched out-of-domain test
 round4.py              Parler and gender-balanced FLEURS splits and scoring
 parler_gen.py          Indic Parler-TTS synthesis (own venv)
+review5_analysis.py    round-5 analyses from the released score files
+transcript_consistency.py  transcript quality from cross-speaker agreement
+round5.py              prompt-disjoint, codec-history and nuisance controls
+round5_lowpass.py      4 kHz band-limit, test clips only
+round5_lp_matched.py   4 kHz band-limit, train, dev and test
 bench_infer.py         inference speed and memory
 plot_figs.py           paper figures
 meta/                  splits (with speaker IDs) and prompts
@@ -213,10 +236,11 @@ results/               all result tables
 - **Urdu deepfake corpus:** CC BY-NC 4.0, from [CSALT-LUMS](https://huggingface.co/datasets/CSALT/deepfake_detection_dataset_urdu) (Munir et al., 2024). Non-commercial research use only.
 - **FLEURS:** CC BY 4.0, Google.
 - **AASIST:** official implementation from [clovaai/aasist](https://github.com/clovaai/aasist) (MIT), cloned separately.
-- **Models:** `facebook/wav2vec2-xls-r-300m`, `openai/whisper-small`, `facebook/mms-tts-urd-script_arabic` and `ai4bharat/indic-parler-tts` (Apache-2.0) are downloaded from Hugging Face under their own licences.
+- **Models** (downloaded from Hugging Face under their own licences): `facebook/wav2vec2-xls-r-300m` (Apache-2.0), `openai/whisper-small` (Apache-2.0), `facebook/mms-tts-urd-script_arabic` (CC BY-NC 4.0) and `ai4bharat/indic-parler-tts` (Apache-2.0).
+- **Not released:** corpus audio, generated TTS audio, features and checkpoints.
 - `meta/texts.csv` contains automatic transcripts of corpus utterances and inherits the corpus licence.
 
-Claude (Anthropic) was used to help write the code in this repository. All experiments were run and checked by the authors.
+Claude (Anthropic) was used to help write and debug the code in this repository and to suggest analyses. All experiments were run and checked by the authors.
 
 ## Citation
 
