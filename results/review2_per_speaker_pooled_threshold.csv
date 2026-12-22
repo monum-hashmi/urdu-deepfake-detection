@@ -3,7 +3,7 @@ seen,Speaker_03,0.0,0.5
 seen,Speaker_07,20.83,3.34
 seen,Speaker_11,0.33,2.5
 seen,Speaker_15,0.0,1.75
-unseen_clean,Speaker_03,0.0,0.23
-unseen_clean,Speaker_07,11.67,5.3
-unseen_clean,Speaker_11,0.17,0.47
-unseen_clean,Speaker_15,0.0,0.76
+unseen_clean,Speaker_03,0.0,0.02
+unseen_clean,Speaker_07,7.0,3.09
+unseen_clean,Speaker_11,0.0,0.2
+unseen_clean,Speaker_15,0.0,0.44

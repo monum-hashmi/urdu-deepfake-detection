@@ -63,7 +63,7 @@ if __name__ == "__main__":
            [(p, True, i) for i, p in enumerate(aug_paths)]
     print(f"Clean clips: {len(all_paths)} | augmented copies: {len(aug_paths)}")
 
-    workers = max(1, (os.cpu_count() or 2) - 1)
+    workers = int(os.environ.get("PREP_WORKERS", min(4, max(1, (os.cpu_count() or 2) - 1))))  # each worker loads sklearn/scipy: keep RAM in check
     counts = {"ok": 0, "skip": 0, "fail": 0}
     with Pool(workers) as pool:
         for i, res in enumerate(pool.imap_unordered(job, jobs, chunksize=8), 1):

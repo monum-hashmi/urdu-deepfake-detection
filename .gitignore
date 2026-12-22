@@ -9,3 +9,8 @@ checkpoints/
 aasist/
 
 .venv_parler/
+
+results/_with_unofficial/
+meta/_with_unofficial/
+logs/
+*.parquet
